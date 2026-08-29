@@ -1,0 +1,49 @@
+{
+  "products": [
+    {
+      "id": "preluno-smoke-001",
+      "sku": "PRELUNO-SMOKE-001",
+      "name": "PRELUNO Async Import Smoke Test 1",
+      "brand": "PRELUNO Test",
+      "model": "Smoke-1",
+      "mpn": "SMOKE-001",
+      "gtin": "9900000000001",
+      "category": "PRELUNO Test",
+      "price": 19.99,
+      "shipping": 0,
+      "currency": "EUR",
+      "in_stock": true,
+      "url": "https://example.com/preluno-smoke-001"
+    },
+    {
+      "id": "preluno-smoke-002",
+      "sku": "PRELUNO-SMOKE-002",
+      "name": "PRELUNO Async Import Smoke Test 2",
+      "brand": "PRELUNO Test",
+      "model": "Smoke-2",
+      "mpn": "SMOKE-002",
+      "gtin": "9900000000002",
+      "category": "PRELUNO Test",
+      "price": 29.99,
+      "shipping": 4.99,
+      "currency": "EUR",
+      "in_stock": true,
+      "url": "https://example.com/preluno-smoke-002"
+    },
+    {
+      "id": "preluno-smoke-003",
+      "sku": "PRELUNO-SMOKE-003",
+      "name": "PRELUNO Async Import Smoke Test 3",
+      "brand": "PRELUNO Test",
+      "model": "Smoke-3",
+      "mpn": "SMOKE-003",
+      "gtin": "9900000000003",
+      "category": "PRELUNO Test",
+      "price": 39.99,
+      "shipping": 0,
+      "currency": "EUR",
+      "in_stock": true,
+      "url": "https://example.com/preluno-smoke-003"
+    }
+  ]
+}
